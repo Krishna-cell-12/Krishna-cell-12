@@ -5,7 +5,7 @@
 
 <img src="assets/hero.svg" width="100%" alt="Krishna Abhang: Full-Stack, ML/AI, Systems" />
 
-<a href="https://krishna-portfolio.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-KRISHNA--PORTFOLIO.VERCEL.APP-1F6FEB?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0A1628" alt="Portfolio" /></a>
+<a href="https://krishna-portfolio12.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-KRISHNA--PORTFOLIO.VERCEL.APP-1F6FEB?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0A1628" alt="Portfolio" /></a>
 <a href="https://linkedin.com/in/krishna-abhang-917910327"><img src="https://img.shields.io/badge/LINKEDIN-KRISHNA--ABHANG-1F6FEB?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0A1628" alt="LinkedIn" /></a>
 <a href="https://leetcode.com/u/krishnaabhang"><img src="https://img.shields.io/badge/LEETCODE-KRISHNAABHANG-1F6FEB?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=0A1628" alt="LeetCode" /></a>
 
